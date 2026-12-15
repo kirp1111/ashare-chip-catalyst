@@ -1,0 +1,16 @@
+{
+  "strategy": "CHIP",
+  "version": "4.3.2",
+  "status": "frozen_research",
+  "prompt_sha256": "3d625ec7816436c01b40cb88e26c83f593008fe09686bdd02775257f90d12a5d",
+  "ciphertext_sha256": "6037e6124c25ad656c4e55a40434bd39b6f2e9d2c77750c9d80e5a34785f3614",
+  "parent_version": "2026-12-13",
+  "algorithm": "AES-256-GCM",
+  "sealed_on": "2026-12-15",
+  "source": "V4.3.2 独立提示词冻结版",
+  "title": "筹码沉淀与产业催化",
+  "stage": "启动前观察",
+  "change": "更新研究提示词与验证口径，保留历史版本和执行基线。",
+  "same_input_replay": "not_run",
+  "deployment": "archive_only"
+}
